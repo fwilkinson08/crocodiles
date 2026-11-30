@@ -56,6 +56,17 @@ blockquote{
     margin: 4em 0 2em 0;
 }
 
+hr{
+    margin: 5rem 0 2rem 0;
+}
+
+.gridimage{
+    display:grid;
+    column-gap: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    margin: 2rem 0;
+}
+
 /*-- navigation --*/
 
 .responsivenav{
@@ -127,18 +138,20 @@ nav a {
     padding: 3rem 0;
 }
 
-.book ul {
+.books ul {
     padding-left: 0;
-    list-style-type: none;
+    
+   
 }
 
 .books li {
     padding-bottom: 1rem;
+     list-style-type: none;
 }
 
 
 footer {
-    background: #D2B0AF;
+    background: #708C95;
     color: #000000;
     text-align: center;
     margin: 4em 0 0em 0;
@@ -146,9 +159,9 @@ footer {
 }
 
 footer a {
-    color:#034523
+    color:#45033b
 }
 
 footer a:hover{
-    color: #957082
+    color: #D2B0AF
 }
